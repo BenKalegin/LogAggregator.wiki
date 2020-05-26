@@ -1,0 +1,1 @@
+Given the text line of the log entry, we make set of hashes.
