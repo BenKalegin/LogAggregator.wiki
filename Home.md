@@ -21,5 +21,3 @@ To estimate J(A,B) using this version of the scheme, let y be the number of hash
 Therefore, for any constant ε > 0 there is a constant k = O(1/ε2) such that the expected error of the estimate is at most ε. For example, 400 hashes would be required to estimate J(A,B) with an expected error less than or equal to .05.
 
 
-Should we use set of hash functions or just one?
-https://arxiv.org/pdf/1303.5479v2.pdf
