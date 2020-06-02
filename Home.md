@@ -7,6 +7,7 @@ Welcome to the LogAggregator wiki!
 ##[Make set of hashes out of log entry text](Make-set-of-hashes-out-of-log-entry-text)
 
 ##TODO MinHashing
+
 ##TODO LSH
 
 # How MinHash works?
