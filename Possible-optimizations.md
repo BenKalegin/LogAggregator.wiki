@@ -1,2 +1,3 @@
 - fast minhash up to 3 times http://gudok.xyz/minhash1/
 - Should we use set of hash functions or just one? https://arxiv.org/pdf/1303.5479v2.pdf
+- hyper minhash in O(log(log(N))) space https://www.groundai.com/project/hyperminhash-minhash-in-loglog-space/4
