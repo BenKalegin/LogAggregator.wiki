@@ -4,11 +4,11 @@ Welcome to the LogAggregator wiki!
 # Big Picture
 
 
-##[Make set of hashes out of log entry text](Make-set-of-hashes-out-of-log-entry-text)
+## [Make set of hashes out of log entry text](Make-set-of-hashes-out-of-log-entry-text)
 
-##TODO MinHashing
+## TODO MinHashing
 
-##TODO LSH
+## TODO LSH
 
 # How MinHash works?
 
